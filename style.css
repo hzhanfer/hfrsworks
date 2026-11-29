@@ -138,7 +138,7 @@
 }
 
 @media (max-width: 768px) {
-    #profile {
+    #maincontent {
         max-width: 100%;
         border-left: none;
         border-right: none;
