@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hanfer's Works</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/base.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="contentarea">
+        <div id="navpanel">
+            <div>
+                <p id="navpanel-title">Hanfer's Works</p>
+                <a id="navpanel-webdomain" href="/">hfrsworks.github.io</a>
+            </div>
+            <div id="navpanel-options">
+                <a id="navpanel-option-home" class="navpanel-option" href="#" onclick="changeMainContent('home'); return false;"><span class="icon-24x24px" style="--url: url('/res/icons/home.svg')"></span>Home</a>
+                <a id="navpanel-option-meartworks" class="navpanel-option" href="#" onclick="changeMainContent('meartworks'); return false;"><span class="icon-24x24px" style="--url: url('/res/icons/art.svg')"></span>Me Artworks</a>
+                <a id="navpanel-option-mevideos" class="navpanel-option" href="#" onclick="changeMainContent('mevideos'); return false;"><span class="icon-24x24px" style="--url: url('/res/icons/play.svg')"></span>Me Vidoes</a>
+                <a id="navpanel-option-mesoftware" class="navpanel-option" href="#" onclick="changeMainContent('mesoftware'); return false;"><span class="icon-24x24px" style="--url: url('/res/icons/code.svg')"></span>Me Software</a>
+            </div>
+        </div>
+        <div id="maincontent">
+            <div id="home" hidden>
+                <img id="profile-banner" draggable="false" alt="Profile Banner" src="/res/images/banner.png">
+                <div id="profile-head">
+                    <div id="profile-head-identity">
+                        <img id="profile-picture" width="128" height="128" draggable="false" alt="Profile Picture" src="/res/images/pfp.png">
+                        <p id="profile-name">Hanfer&#x3060;&#x3088;</p>
+                        <p id="profile-pronouns">Male, He/Him</p>
+                    </div>
+                    <div>
+                        <p id="profile-description">
+<b>Hawltz Hanfer Reganval</b><br>
+<p class="semi-transparent">(NOTE: I'm under 18-years-old, this website contains SFW material only)</p><br>
+It is ye big sharky, sharky Hanfer, ye Hanfer old and fat, lazy too.<br>
+Me professions: artist, writer, animator, programmer, and a casual gamer. Me enjoy making stuff.<br>
+<br>
+This is me website me made to display me creations.
+Am a silly sharkie, am fat, and am uh, want know <a class="function-anchor">more</a>?
+                        </p>
+                    </div>
+                </div>
+                <div id="profile-posts">
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                    <p>a</p><br>
+                </div>
+            </div>
+            <div id="meartworks" hidden></div>
+        </div>
+        <div id="utilitypanel">
+            <p>Stuff</p>
+        </div>
+    </div>
+    <script defer src="main.js"></script>
+</body>
+</html>

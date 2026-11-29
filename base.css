@@ -1,0 +1,80 @@
+:root {
+    --text-color: #ddd0d8;
+    --line-color: #ddd0d81c;
+    --scrollbar-color: #ddd0d810;
+    --scrollbar-thumb-color: #ddd0d81f;
+    --scrollbar-thumb-hover-color: #ddd0d84d;
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 0.025em;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+    background: var(--scrollbar-color);
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover-color);
+}
+
+
+html {
+    height: 100%;
+}
+
+body {
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: #0c090c;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover, a:focus {
+    text-decoration: underline;
+}
+
+
+.semi-transparent {
+    opacity: 0.5;
+}
+
+
+.function-anchor {
+    opacity: 0.75;
+    font-style: italic;
+}
+
+.icon-24x24px {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    mask: var(--url) center / contain no-repeat;
+    -webkit-mask: var(--url) center / contain no-repeat;
+    background-color: var(--text-color);
+}

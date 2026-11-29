@@ -1,0 +1,147 @@
+#contentarea {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    overflow: hidden;
+    justify-content: center;
+}
+
+
+#navpanel {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+    gap: 25px;
+}
+
+#navpanel-title {
+    font-family: 'EG Garamond';
+    font-size: 28px;
+}
+
+#navpanel-webdomain {
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+#navpanel-options {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.navpanel-option {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.navpanel-option:hover, .navpanel-option:focus {
+    text-decoration: none;
+    background-color: #ddd0d827;
+}
+
+.navpanel-option[chosen] {
+    background-color: #ddd0d827;
+}
+
+
+#utilitypanel {
+    flex: 1;
+    padding: 25px;
+}
+
+
+#maincontent {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    min-width: 0;
+    max-width: 65%;
+    overflow-y: scroll;
+    border-left: 1px solid var(--line-color);
+}
+
+#maincontent::-webkit-scrollbar {
+    border-left: 1px solid var(--line-color);
+    border-right: 1px solid var(--line-color);
+}
+
+#maincontent [hidden] {
+    transform: scale(0);
+}
+
+
+#home {
+    display: flex;
+    flex-direction: column;
+}
+
+#profile-banner {
+    -webkit-user-drag: none;
+    pointer-events: none;
+}
+
+#profile-head {
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    gap: 25px;
+    border-bottom: 1px solid var(--line-color);
+}
+
+#profile-head-identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#profile-picture {
+    min-width: 128px;
+    height: 128px;
+    border: 1px solid var(--line-color);
+    border-radius: 128px;
+    -webkit-user-drag: none;
+    pointer-events: none;
+}
+
+#profile-name {
+    font-family: 'EB Garamond';
+    font-weight: bold;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+#profile-pronouns {
+    font-size: 15px;
+    opacity: 0.5;
+}
+
+#profile-description {
+    hyphens: auto;
+    text-align: justify;
+    padding-right: 5px;
+    font-size: 18px;
+}
+
+#profile-posts {
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    #profile {
+        max-width: 100%;
+        border-left: none;
+        border-right: none;
+        align-self: flex-start;
+    }
+}
