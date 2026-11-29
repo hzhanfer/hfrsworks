@@ -144,4 +144,14 @@
         border-right: none;
         align-self: flex-start;
     }
+
+    #navpanel {
+        position: absolute;
+        left: 0;
+    }
+
+    #utilitypanel {
+        position: absolute;
+        right: 0;
+    }
 }
