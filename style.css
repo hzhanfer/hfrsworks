@@ -141,16 +141,19 @@
     #maincontent {
         max-width: 100%;
         border-left: none;
-        border-right: none;
     }
 
     #navpanel {
         position: absolute;
-        left: 0;
+        width: 256px;
+        left: -256px;
+        border-right: 1px solid var(--line-color);
     }
 
     #utilitypanel {
         position: absolute;
-        right: 0;
+        width: 256px;
+        right: 256px;
+        border-left: 1px solid var(--line-color);
     }
 }
