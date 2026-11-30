@@ -164,8 +164,8 @@
     }
 
     #profile-picture {
-        width: 16px;
-        height: 16px;
+        min-width: 32px;
+        height: 32px;
         border-radius: 32px;
     }
 
