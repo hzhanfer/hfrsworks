@@ -138,6 +138,10 @@
 }
 
 @media (max-width: 768px) {
+    #contentarea {
+        
+    }
+
     #maincontent {
         max-width: 100%;
         border-left: none;
@@ -148,6 +152,7 @@
         width: 256px;
         left: -256px;
         border-right: 1px solid var(--line-color);
+        background-color: #0c090c;
     }
 
     #utilitypanel {
@@ -155,5 +160,16 @@
         width: 256px;
         right: 256px;
         border-left: 1px solid var(--line-color);
+        background-color: #0c090c;
+    }
+
+    #profile-picture {
+        width: 32px;
+        height: 32px;
+        border-radius: 32px;
+    }
+
+    #profile-description {
+        font-size: 15px;
     }
 }
