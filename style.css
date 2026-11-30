@@ -106,12 +106,14 @@
 }
 
 #profile-picture {
+    width: 128px;
     min-width: 128px;
     height: 128px;
     border: 1px solid var(--line-color);
     border-radius: 128px;
     -webkit-user-drag: none;
     pointer-events: none;
+    flex-shrink: 0;
 }
 
 #profile-name {
@@ -138,10 +140,6 @@
 }
 
 @media (max-width: 768px) {
-    #contentarea {
-        
-    }
-
     #maincontent {
         max-width: 100%;
         border-left: none;
@@ -164,6 +162,7 @@
     }
 
     #profile-picture {
+        width: 48px;
         min-width: 48px;
         height: 48px;
         border-radius: 48px;
