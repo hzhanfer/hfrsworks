@@ -1,0 +1,138 @@
+#topbar {
+    display: none;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--line-color);
+    padding: 7.5px;
+    gap: 7.5px;
+    background-color: #0c080c;
+}
+
+#topbar-webdomain {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+#contentarea {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    overflow: hidden;
+    justify-content: center;
+}
+
+
+#navpanel {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+    gap: 25px;
+}
+
+#navpanel-title {
+    font-family: 'EG Garamond';
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#navpanel-webdomain {
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+#navpanel-options {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.navpanel-option {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.navpanel-option:hover, .navpanel-option:focus {
+    text-decoration: none;
+    background-color: #ddd0d80a;
+}
+
+.navpanel-option[chosen] {
+    background-color: #ddd0d827;
+}
+
+
+#utilitypanel {
+    flex: 1;
+    padding: 25px;
+}
+
+
+#maincontent {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    width: 65%;
+    max-width: 65%;
+    overflow-y: scroll;
+    border-left: 1px solid var(--line-color);
+}
+
+#maincontent::-webkit-scrollbar {
+    border-left: 1px solid var(--line-color);
+    border-right: 1px solid var(--line-color);
+}
+
+
+@media (max-width: 768px) {
+    #topbar {
+        display: flex;
+    }
+
+
+    #maincontent {
+        width: 100%;
+        max-width: 100%;
+        border-left: none;
+    }
+
+
+    #navpanel {
+        z-index: 1000;
+        flex: 0 1 auto;
+        position: absolute;
+        left: -266px;
+        width: 256px;
+        margin: 10px;
+        border: 1px solid var(--line-color);
+        border-radius: 10px;
+        background-color: #0c090c;
+        transition: left 0.2s ease;
+    }
+
+
+    #utilitypanel {
+        z-index: 1000;
+        flex: 0 1 auto;
+        position: absolute;
+        right: -266px;
+        width: 256px;
+        margin: 10px;
+        border: 1px solid var(--line-color);
+        border-radius: 10px;
+        background-color: #0c090c;
+        transition: right 0.2s ease;
+    }
+
+}

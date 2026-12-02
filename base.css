@@ -13,6 +13,7 @@
     box-sizing: border-box;
     color: var(--text-color);
     font-family: 'Roboto', sans-serif;
+    font-size: inherit;
     letter-spacing: 0.025em;
     user-select: none;
     -webkit-tap-highlight-color: transparent;
@@ -59,9 +60,53 @@ a:hover, a:focus {
     text-decoration: underline;
 }
 
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+.inherit-gap {
+    gap: inherit;
+}
+
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-row-center-items-y {
+    align-items: center;
+}
+
+.flex-space-between {
+    justify-content: space-between;
+}
+
+
+.btn-24x24px-icon {
+    width: 29px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 29px;
+    border-radius: 5px;
+    padding: 2.5px;
+}
+
+.btn-24x24px-icon:hover, .btn-24x24px-icon:focus {
+    background-color: #ddd0d818;
+}
+
 
 .semi-transparent {
     opacity: 0.5;
+}
+
+
+.indent {
+    text-indent: 4em;
 }
 
 
@@ -69,6 +114,7 @@ a:hover, a:focus {
     opacity: 0.75;
     font-style: italic;
 }
+
 
 .icon-24x24px {
     display: inline-block;

@@ -1,3 +1,20 @@
+#topbar {
+    display: none;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--line-color);
+    padding: 7.5px;
+    gap: 7.5px;
+    background-color: #0c080c;
+}
+
+#topbar-webdomain {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
 #contentarea {
     display: flex;
     flex-direction: row;
@@ -20,6 +37,7 @@
 #navpanel-title {
     font-family: 'EG Garamond';
     font-size: 28px;
+    font-weight: bold;
 }
 
 #navpanel-webdomain {
@@ -46,7 +64,7 @@
 
 .navpanel-option:hover, .navpanel-option:focus {
     text-decoration: none;
-    background-color: #ddd0d827;
+    background-color: #ddd0d80a;
 }
 
 .navpanel-option[chosen] {
@@ -65,7 +83,7 @@
     flex-direction: column;
     height: 100%;
     min-height: 0;
-    min-width: 0;
+    width: 65%;
     max-width: 65%;
     overflow-y: scroll;
     border-left: 1px solid var(--line-color);
@@ -74,10 +92,6 @@
 #maincontent::-webkit-scrollbar {
     border-left: 1px solid var(--line-color);
     border-right: 1px solid var(--line-color);
-}
-
-#maincontent [hidden] {
-    transform: scale(0);
 }
 
 
@@ -139,36 +153,96 @@
     padding: 25px;
 }
 
+
+#aboutme {
+    position: absolute;
+    left: 50%;
+    top: -40%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 80%;
+    border-radius: 10px;
+    padding: 20px 20px 20px 22.5px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    hyphens: auto;
+    text-align: justify;
+    background-color: #0c090c;
+    border: 1px solid var(--line-color);
+    transition: top 0.2s ease;
+}
+
+#aboutme-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#aboutme-contentcont * {
+    flex: 1;
+    max-height: 100%;
+    overflow-y: auto;
+    line-height: 1.3em;
+}
+
+
 @media (max-width: 768px) {
+    #topbar {
+        display: flex;
+    }
+
+
     #maincontent {
+        width: 100%;
         max-width: 100%;
         border-left: none;
     }
 
+
     #navpanel {
+        z-index: 1000;
+        flex: 0 1 auto;
         position: absolute;
+        left: -266px;
         width: 256px;
-        left: -256px;
-        border-right: 1px solid var(--line-color);
+        margin: 10px;
+        border: 1px solid var(--line-color);
+        border-radius: 10px;
         background-color: #0c090c;
+        transition: left 0.2s ease;
     }
+
 
     #utilitypanel {
+        z-index: 1000;
+        flex: 0 1 auto;
         position: absolute;
+        right: -266px;
         width: 256px;
-        right: 256px;
-        border-left: 1px solid var(--line-color);
+        margin: 10px;
+        border: 1px solid var(--line-color);
+        border-radius: 10px;
         background-color: #0c090c;
+        transition: right 0.2s ease;
     }
+
 
     #profile-picture {
-        width: 48px;
-        min-width: 48px;
-        height: 48px;
-        border-radius: 48px;
+        width: 78px;
+        min-width: 78px;
+        height: 78px;
+        border-radius: 78px;
     }
 
-    #profile-description {
-        font-size: 15px;
+    #profile-description, #profile-description * {
+        font-size: 14px;
+    }
+
+    #profile-name {
+        font-size: 18px;
+    }
+
+    #profile-pronouns {
+        font-size: 12px;
     }
 }

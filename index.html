@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hanfer's Works</title>
+    <title>Hanfer's Works - Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
@@ -12,6 +12,17 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+    <div id="topbar">
+        <div class="flex-row flex-row-center-items-y inherit-gap">
+            <button id="navpanel-btn" class="btn-24x24px-icon">
+                <span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/burger.svg');"></span>
+            </button>
+            <a id="topbar-webdomain" href="/hfrsworks/">hfrsworks.github.io</a>
+        </div>
+        <button id="utilitypanel-btn" class="btn-24x24px-icon">
+            <span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/magnifying-glass.svg')"></span>
+        </button>
+    </div>
     <div id="contentarea">
         <div id="navpanel">
             <div>
@@ -19,52 +30,42 @@
                 <a id="navpanel-webdomain" href="/hfrsworks/">hfrsworks.github.io</a>
             </div>
             <div id="navpanel-options">
-                <a id="navpanel-option-home" class="navpanel-option" href="#" onclick="changeMainContent('home'); return false;"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/home.svg')"></span>Home</a>
-                <a id="navpanel-option-meartworks" class="navpanel-option" href="#" onclick="changeMainContent('meartworks'); return false;"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/art.svg')"></span>Me Artworks</a>
-                <a id="navpanel-option-mevideos" class="navpanel-option" href="#" onclick="changeMainContent('mevideos'); return false;"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/play.svg')"></span>Me Vidoes</a>
-                <a id="navpanel-option-mesoftware" class="navpanel-option" href="#" onclick="changeMainContent('mesoftware'); return false;"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/code.svg')"></span>Me Software</a>
+                <a id="navpanel-option-home" class="navpanel-option" href="/hfrsworks/"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/home.svg')"></span>Home</a>
+                <a id="navpanel-option-meartworks" class="navpanel-option" href="/hfrsworks/meartworks"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/art.svg')"></span>Me Artworks</a>
+                <a id="navpanel-option-mevideos" class="navpanel-option" href="/hfrsworks/mevideos"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/play.svg')"></span>Me Vidoes</a>
+                <a id="navpanel-option-mesoftware" class="navpanel-option" href="/hfrsworks/mesoftware"><span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/code.svg')"></span>Me Software</a>
             </div>
         </div>
         <div id="maincontent">
-            <div id="home" hidden>
-                <img id="profile-banner" draggable="false" alt="Profile Banner" src="/hfrsworks/res/images/banner.png">
+            <div id="home">
+                <img id="profile-banner" loading="lazy" draggable="false" alt="Profile Banner" src="/hfrsworks/res/images/banner.png">
                 <div id="profile-head">
                     <div id="profile-head-identity">
-                        <img id="profile-picture"  draggable="false" alt="Profile Picture" src="/hfrsworks/res/images/pfp.png">
+                        <img id="profile-picture" loading="lazy" draggable="false" alt="Profile Picture" src="/hfrsworks/res/images/pfp.png">
                         <p id="profile-name">Hanfer&#x3060;&#x3088;</p>
                         <p id="profile-pronouns">Male, He/Him</p>
                     </div>
                     <div>
-                        <p id="profile-description">
-<b>Hawltz Hanfer Reganval</b><br>
-<p class="semi-transparent">(NOTE: I'm under 18-years-old, this website contains SFW material only)</p><br>
-It is ye big sharky, sharky Hanfer, ye Hanfer old and fat, lazy too.<br>
-Me professions: artist, writer, animator, programmer, and a casual gamer. Me enjoy making stuff.<br>
-<br>
-This is me website me made to display me creations.
-Am a silly sharkie, am fat, and am uh, want know <a class="function-anchor" href="#" onclick="showMore(); return false;">more</a>?
-                        </p>
+                        <p id="profile-description"></p>
                     </div>
                 </div>
-                <div id="profile-posts">
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                    <p>a</p><br>
-                </div>
+                <div id="profile-posts"></div>
             </div>
-            <div id="meartworks" hidden></div>
         </div>
         <div id="utilitypanel">
             <p>Stuff</p>
         </div>
     </div>
+    <div id="aboutme">
+        <div class="flex-row flex-row-center-items-y flex-space-between">
+            <p id="aboutme-title">About me</p>
+            <button class="btn-24x24px-icon" onclick="toggleShowMoreAboutMe(); return false">
+                <span class="icon-24x24px" style="--url: url('/hfrsworks/res/icons/close.svg');"></span>
+            </button>
+        </div>
+        <p id="aboutme-contentcont"></p>
+    </div>
+    <script defer src="./base.js"></script>
     <script defer src="./main.js"></script>
 </body>
 </html>
