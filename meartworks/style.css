@@ -67,7 +67,7 @@
     background-color: #ddd0d80a;
 }
 
-.navpanel-option[chosen] {
+.navpanel-option[selected] {
     background-color: #ddd0d827;
 }
 

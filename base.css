@@ -4,6 +4,7 @@
     --scrollbar-color: #ddd0d810;
     --scrollbar-thumb-color: #ddd0d81f;
     --scrollbar-thumb-hover-color: #ddd0d84d;
+    --accent-color: #a53aa8;
 }
 
 
@@ -75,6 +76,11 @@ button {
 .flex-row {
     display: flex;
     flex-direction: row;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
 }
 
 .flex-row-center-items-y {

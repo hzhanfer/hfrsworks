@@ -1,7 +1,5 @@
-<b>Hawltz Hanfer Reganval</b><br>
-<i class="semi-transparent">(NOTE: I'm under 18-years-old, this website contains SFW material only)</i><br>
 It is ye big sharky, sharky Hanfer, ye Hanfer old and fat, lazy too.<br>
 Me professions: artist, writer, animator, programmer, and a casual gamer. Me enjoy making stuff.<br>
 <br>
-This is me website me made to display me creations.
+This is me website me made to display me creations.<br>
 Am a silly sharkie, am fat, and am uh, want know <a class="function-anchor" href="#" onclick="toggleShowMoreAboutMe(); return false;">more</a>?
