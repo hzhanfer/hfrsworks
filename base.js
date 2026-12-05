@@ -1,4 +1,4 @@
-const underMaintainance = false;
+const underMaintainance = true;
 const maintainanceTitle = 'Work in Progress';
 const maintainanceMsg = 'This website is still not finished...';
 
